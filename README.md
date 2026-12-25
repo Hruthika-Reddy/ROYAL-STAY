@@ -198,6 +198,4 @@ T. Mona Sree | Frontend
 T. Varshini | Frontend + Backend
 Y. Yamuna | Frontend
 
-## Contact
-Project owner: Varshinireddy03 (GitHub)
-For questions or help: open an issue in this repository.
+
